@@ -20,13 +20,6 @@ from . import config
 from .features import StockDay
 
 
-def predict_at_events(sd: StockDay, model, horizon_s: int, max_t=None):
-    t = sd.decision_times()
-    t = t[t + horizon_s * 10**9 + max(config.LATENCIES_NS) <= sd.ts[-1]] if max_t is None else t
-    X = sd.features(t)
-    return t, model.predict(X)
-
-
 def run_backtest(sd: StockDay, t: np.ndarray, pred_bps: np.ndarray, horizon_s: int, delta_ns: int,
                  rule: str = "cost", top_threshold_bps: float = np.inf) -> dict:
     h = horizon_s * 10**9
