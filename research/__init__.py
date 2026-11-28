@@ -1,0 +1,1 @@
+"""AlphaDecay research package."""

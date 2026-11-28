@@ -1,0 +1,150 @@
+{
+  "rule": "Universe selection from the selection-day scan. Run once; the result is committed to config/universe.json.\n\nRule (fixed in advance, see docs/REPORT.md): NASDAQ Global Select common stocks, not ETPs, ranked by\nexecuted dollar volume. Top 10 with VWAP in [$5, $40] are large-tick; top 10 with VWAP in [$150, $1500]\nare small-tick. In each group, liquidity ranks 3, 6, 9 (1-based) are held-out test stocks.",
+  "selection_day": "2019-01-30",
+  "groups": {
+    "large_tick": [
+      {
+        "symbol": "AMD",
+        "rank": 1,
+        "vwap": 22.26,
+        "dollar_volume_musd": 821.6,
+        "split": "train"
+      },
+      {
+        "symbol": "MU",
+        "rank": 2,
+        "vwap": 38.22,
+        "dollar_volume_musd": 253.3,
+        "split": "train"
+      },
+      {
+        "symbol": "CMCSA",
+        "rank": 3,
+        "vwap": 35.48,
+        "dollar_volume_musd": 150.8,
+        "split": "test"
+      },
+      {
+        "symbol": "EBAY",
+        "rank": 4,
+        "vwap": 33.57,
+        "dollar_volume_musd": 150.1,
+        "split": "train"
+      },
+      {
+        "symbol": "AMAT",
+        "rank": 5,
+        "vwap": 39.37,
+        "dollar_volume_musd": 135.7,
+        "split": "train"
+      },
+      {
+        "symbol": "CZR",
+        "rank": 6,
+        "vwap": 8.99,
+        "dollar_volume_musd": 94.8,
+        "split": "test"
+      },
+      {
+        "symbol": "AAL",
+        "rank": 7,
+        "vwap": 36.43,
+        "dollar_volume_musd": 76.3,
+        "split": "train"
+      },
+      {
+        "symbol": "SIRI",
+        "rank": 8,
+        "vwap": 5.93,
+        "dollar_volume_musd": 62.7,
+        "split": "train"
+      },
+      {
+        "symbol": "FHB",
+        "rank": 9,
+        "vwap": 26.28,
+        "dollar_volume_musd": 51.3,
+        "split": "test"
+      },
+      {
+        "symbol": "FITB",
+        "rank": 10,
+        "vwap": 27.18,
+        "dollar_volume_musd": 49.1,
+        "split": "train"
+      }
+    ],
+    "small_tick": [
+      {
+        "symbol": "AAPL",
+        "rank": 1,
+        "vwap": 163.24,
+        "dollar_volume_musd": 1861.5,
+        "split": "train"
+      },
+      {
+        "symbol": "FB",
+        "rank": 2,
+        "vwap": 153.34,
+        "dollar_volume_musd": 1663.0,
+        "split": "train"
+      },
+      {
+        "symbol": "TSLA",
+        "rank": 3,
+        "vwap": 302.96,
+        "dollar_volume_musd": 1094.2,
+        "split": "test"
+      },
+      {
+        "symbol": "NFLX",
+        "rank": 4,
+        "vwap": 336.33,
+        "dollar_volume_musd": 692.1,
+        "split": "train"
+      },
+      {
+        "symbol": "GOOGL",
+        "rank": 5,
+        "vwap": 1089.94,
+        "dollar_volume_musd": 452.9,
+        "split": "train"
+      },
+      {
+        "symbol": "GOOG",
+        "rank": 6,
+        "vwap": 1080.45,
+        "dollar_volume_musd": 388.5,
+        "split": "test"
+      },
+      {
+        "symbol": "AMGN",
+        "rank": 7,
+        "vwap": 183.5,
+        "dollar_volume_musd": 372.4,
+        "split": "train"
+      },
+      {
+        "symbol": "AVGO",
+        "rank": 8,
+        "vwap": 270.64,
+        "dollar_volume_musd": 260.7,
+        "split": "train"
+      },
+      {
+        "symbol": "ALGN",
+        "rank": 9,
+        "vwap": 223.78,
+        "dollar_volume_musd": 252.0,
+        "split": "test"
+      },
+      {
+        "symbol": "LRCX",
+        "rank": 10,
+        "vwap": 170.38,
+        "dollar_volume_musd": 205.1,
+        "split": "train"
+      }
+    ]
+  }
+}
